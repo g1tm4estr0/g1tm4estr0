@@ -1,0 +1,22 @@
+<svg width="900" height="124" viewBox="0 0 900 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#D0D7DE" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="900" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="lineLight" x1="40" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2328" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1F2328" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="123" rx="10" fill="url(#bgLight)" stroke="#D0D7DE"/>
+  <rect x="1" y="1" width="898" height="122" rx="9.5" fill="url(#gridLight)"/>
+
+  <text x="40" y="58" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="650" letter-spacing="-0.6">ML / LLM Engineer</text>
+  <rect x="40" y="70" width="140" height="1.5" rx="0.75" fill="url(#lineLight)"/>
+  <text x="40" y="95" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">Python  ·  C++  ·  Local Inference  ·  AI Agents</text>
+</svg>
