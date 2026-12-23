@@ -18,7 +18,7 @@
 ​<table>
 <tr>
 <td width="50%" valign="top">
-<strong>Jarvis</strong> &nbsp;<sub>Локальный AI-ассистент · <a href="[repo-or-demo-link]">Ссылка</a></sub>
+<strong>Jarvis</strong> &nbsp;<sub>Локальный AI-ассистент · <a href="https://github.com/g1tm4estr0/bonch-autocheck">Ссылка</a></sub>
 <br/><br/>
 <ul>
 <li>Локальный инференс квантованных MoE и dense LLM (<code>llama.cpp</code>, Strata) на 11 ГБ VRAM с контекстом 64k–256k.</li>
